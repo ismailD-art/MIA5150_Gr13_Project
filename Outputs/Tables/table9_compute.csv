@@ -1,0 +1,6 @@
+Judge,Model,GPU,Judgments,Seconds per judgment,GPU-hours,Mean prompt tokens,Peak GPU memory (GB),"Mean P(A,B,C) after [["
+Qwen2.5-7B,Qwen/Qwen2.5-7B-Instruct,Tesla T4,3628,1.388,1.4,937.7,15.15,1.0
+Llama-3.1-8B,meta-llama/Llama-3.1-8B-Instruct,Tesla T4,3628,1.476,1.49,947.3,11.0,0.999
+Mistral-7B,mistralai/Mistral-7B-Instruct-v0.3,Tesla T4,3628,1.557,1.57,1056.3,12.27,0.994
+Phi-3.5-mini,microsoft/Phi-3.5-mini-instruct,Tesla T4,3628,1.244,1.25,1093.2,11.33,1.0
+Granite-3.3-8B,ibm-granite/granite-3.3-8b-instruct,Tesla T4,3628,2.153,2.17,1071.9,10.75,0.995

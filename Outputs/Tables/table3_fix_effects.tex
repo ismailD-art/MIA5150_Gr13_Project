@@ -1,0 +1,42 @@
+\begin{table}[t]
+  \caption{Effect of the swap-based fixes on agreement, paired bootstrap against the single-order baseline.}
+  \label{tab:table3_fix_effects}
+  \centering
+  \small
+  \begin{tabular}{lllllll}
+    \toprule
+    Judge & Setup & Fix & Baseline (\%) & With fix (\%) & Change (points) & p-value \\
+    \midrule
+    Qwen2.5-7B & with ties & Swap-and-tie & 61.0 & 59.3 & -1.6 [-3.1, -0.1] & 0.040 \\
+    Qwen2.5-7B & with ties & Swap-and-average & 61.0 & 62.8 & +1.8 [+0.6, +3.0] & 0.003 \\
+    Qwen2.5-7B & no expert ties & Swap-and-tie & 72.6 & 62.3 & -10.4 [-11.9, -8.9] & <0.001 \\
+    Qwen2.5-7B & no expert ties & Swap-and-average & 72.6 & 75.9 & +3.3 [+1.8, +4.7] & <0.001 \\
+    Qwen2.5-7B & MT-Bench S2 & Swap-and-tie & 79.6 & 86.8 & +7.3 [+6.1, +8.5] & <0.001 \\
+    Qwen2.5-7B & MT-Bench S2 & Swap-and-average & 79.6 & 81.0 & +1.4 [+0.2, +2.7] & 0.018 \\
+    Llama-3.1-8B & with ties & Swap-and-tie & 56.9 & 56.6 & -0.3 [-2.3, +1.7] & 0.731 \\
+    Llama-3.1-8B & with ties & Swap-and-average & 56.9 & 59.3 & +2.4 [+0.8, +3.8] & 0.003 \\
+    Llama-3.1-8B & no expert ties & Swap-and-tie & 73.3 & 56.2 & -17.0 [-18.9, -15.3] & <0.001 \\
+    Llama-3.1-8B & no expert ties & Swap-and-average & 73.3 & 76.2 & +2.9 [+0.9, +4.8] & 0.004 \\
+    Llama-3.1-8B & MT-Bench S2 & Swap-and-tie & 73.7 & 85.9 & +12.2 [+10.6, +13.9] & <0.001 \\
+    Llama-3.1-8B & MT-Bench S2 & Swap-and-average & 73.7 & 76.6 & +2.9 [+1.0, +4.7] & 0.004 \\
+    Mistral-7B & with ties & Swap-and-tie & 53.3 & 50.8 & -2.5 [-4.7, -0.2] & 0.024 \\
+    Mistral-7B & with ties & Swap-and-average & 53.3 & 58.2 & +4.9 [+3.4, +6.5] & <0.001 \\
+    Mistral-7B & no expert ties & Swap-and-tie & 69.3 & 46.7 & -22.6 [-24.5, -20.8] & <0.001 \\
+    Mistral-7B & no expert ties & Swap-and-average & 69.3 & 75.7 & +6.4 [+4.4, +8.5] & <0.001 \\
+    Mistral-7B & MT-Bench S2 & Swap-and-tie & 69.5 & 85.4 & +16.0 [+14.1, +17.9] & <0.001 \\
+    Mistral-7B & MT-Bench S2 & Swap-and-average & 69.5 & 75.8 & +6.4 [+4.4, +8.5] & <0.001 \\
+    Phi-3.5-mini & with ties & Swap-and-tie & 57.0 & 56.5 & -0.5 [-2.2, +1.2] & 0.541 \\
+    Phi-3.5-mini & with ties & Swap-and-average & 57.0 & 59.0 & +2.0 [+0.8, +3.2] & 0.001 \\
+    Phi-3.5-mini & no expert ties & Swap-and-tie & 73.6 & 61.2 & -12.4 [-13.9, -10.9] & <0.001 \\
+    Phi-3.5-mini & no expert ties & Swap-and-average & 73.6 & 75.8 & +2.2 [+0.7, +3.8] & 0.005 \\
+    Phi-3.5-mini & MT-Bench S2 & Swap-and-tie & 73.9 & 81.4 & +7.5 [+6.2, +8.8] & <0.001 \\
+    Phi-3.5-mini & MT-Bench S2 & Swap-and-average & 73.9 & 76.1 & +2.2 [+0.7, +3.8] & 0.005 \\
+    Granite-3.3-8B & with ties & Swap-and-tie & 52.1 & 47.7 & -4.4 [-6.7, -1.9] & <0.001 \\
+    Granite-3.3-8B & with ties & Swap-and-average & 52.1 & 58.0 & +5.9 [+4.2, +7.6] & <0.001 \\
+    Granite-3.3-8B & no expert ties & Swap-and-tie & 67.8 & 40.9 & -27.0 [-29.0, -25.0] & <0.001 \\
+    Granite-3.3-8B & no expert ties & Swap-and-average & 67.8 & 75.6 & +7.7 [+5.5, +9.9] & <0.001 \\
+    Granite-3.3-8B & MT-Bench S2 & Swap-and-tie & 67.9 & 86.2 & +18.4 [+16.3, +20.4] & <0.001 \\
+    Granite-3.3-8B & MT-Bench S2 & Swap-and-average & 67.9 & 75.6 & +7.7 [+5.4, +9.9] & <0.001 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

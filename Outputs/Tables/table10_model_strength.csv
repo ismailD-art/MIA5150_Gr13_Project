@@ -1,0 +1,7 @@
+model,expert win rate
+gpt-4,0.733
+gpt-3.5-turbo,0.652
+claude-v1,0.65
+vicuna-13b-v1.2,0.48
+alpaca-13b,0.287
+llama-13b,0.154
