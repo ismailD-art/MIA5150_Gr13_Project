@@ -1,0 +1,38 @@
+Qwen2.5-7B
+  Flip rate: 27.8 [25.7, 29.9]% of 1814 pairs change verdict when the answer order is swapped.
+  Picks the first-shown answer in 55.2 [54.1, 56.2]% of non-tie verdicts (50% = no preference).
+  Agreement with experts (no expert ties): single order 72.6 [70.5, 74.8]%, swap-and-tie 62.3 [59.6, 65.0]%, swap-and-average 75.9 [73.8, 77.9]%.
+  Change from swap-and-average: +3.3 [+1.8, +4.7] points (p = <0.001).
+  Agreement with ties (S1): 61.0 [59.0, 63.0]%; MT-Bench S2: 79.6 [77.7, 81.4]%.
+
+Llama-3.1-8B
+  Flip rate: 38.3 [36.1, 40.5]% of 1814 pairs change verdict when the answer order is swapped.
+  Picks the first-shown answer in 66.9 [65.7, 68.1]% of non-tie verdicts (50% = no preference).
+  Agreement with experts (no expert ties): single order 73.3 [71.2, 75.3]%, swap-and-tie 56.2 [53.3, 58.9]%, swap-and-average 76.2 [73.9, 78.3]%.
+  Change from swap-and-average: +2.9 [+0.9, +4.8] points (p = 0.004).
+  Agreement with ties (S1): 56.9 [54.9, 58.9]%; MT-Bench S2: 73.7 [71.6, 75.7]%.
+
+Mistral-7B
+  Flip rate: 49.0 [46.6, 51.3]% of 1814 pairs change verdict when the answer order is swapped.
+  Picks the first-shown answer in 74.1 [72.9, 75.2]% of non-tie verdicts (50% = no preference).
+  Agreement with experts (no expert ties): single order 69.3 [67.3, 71.3]%, swap-and-tie 46.7 [44.0, 49.4]%, swap-and-average 75.7 [73.6, 77.8]%.
+  Change from swap-and-average: +6.4 [+4.4, +8.5] points (p = <0.001).
+  Agreement with ties (S1): 53.3 [51.3, 55.4]%; MT-Bench S2: 69.5 [67.4, 71.4]%.
+
+Phi-3.5-mini
+  Flip rate: 28.7 [26.7, 30.9]% of 1814 pairs change verdict when the answer order is swapped.
+  Picks the first-shown answer in 42.7 [41.5, 43.9]% of non-tie verdicts (50% = no preference).
+  Agreement with experts (no expert ties): single order 73.6 [71.5, 75.7]%, swap-and-tie 61.2 [58.7, 63.8]%, swap-and-average 75.8 [73.7, 77.9]%.
+  Change from swap-and-average: +2.2 [+0.7, +3.8] points (p = 0.005).
+  Agreement with ties (S1): 57.0 [55.0, 59.2]%; MT-Bench S2: 73.9 [71.9, 76.0]%.
+
+Granite-3.3-8B
+  Flip rate: 55.1 [52.8, 57.5]% of 1814 pairs change verdict when the answer order is swapped.
+  Picks the first-shown answer in 75.7 [74.4, 76.9]% of non-tie verdicts (50% = no preference).
+  Agreement with experts (no expert ties): single order 67.8 [65.8, 70.0]%, swap-and-tie 40.9 [38.1, 43.6]%, swap-and-average 75.6 [73.5, 77.6]%.
+  Change from swap-and-average: +7.7 [+5.5, +9.9] points (p = <0.001).
+  Agreement with ties (S1): 52.1 [50.1, 54.1]%; MT-Bench S2: 67.9 [65.8, 70.0]%.
+
+References (Zheng et al., 2023, Table 5a, first turn): GPT-4 judge 66% (with ties), 85% (S2);
+expert vs expert 63% (with ties), 81% (S2).
+Total GPU-hours: 7.88
