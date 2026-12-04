@@ -1,6 +1,6 @@
 # Position bias in small open LLM judges: code and outputs
 
-MIA 5150 course project, Ismail Dabbarh and Abir Boutahri (University of Ottawa, Fall 2026).
+MIA 5150 course project, Group 13 (University of Ottawa, Fall 2026).
 Code for the report *"Does Answer Order Sway Small LLM Judges? Measuring and Correcting Position
 Bias in Open 7–8B Evaluators"*.
 
