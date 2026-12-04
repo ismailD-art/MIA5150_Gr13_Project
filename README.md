@@ -4,6 +4,8 @@ MIA 5150 course project, Ismail Dabbarh and Abir Boutahri (University of Ottawa,
 Code for the report *"Does Answer Order Sway Small LLM Judges? Measuring and Correcting Position
 Bias in Open 7–8B Evaluators"*.
 
+Repository: https://github.com/ismailD-art/MIA5150_Gr13_Project
+
 We judge every expert-labelled answer pair in the MT-Bench human judgments in both answer orders
 with five 4-bit open judges, then compare a single-order judge with two swap-based fixes
 (swap-and-tie and swap-and-average) against the expert votes.
