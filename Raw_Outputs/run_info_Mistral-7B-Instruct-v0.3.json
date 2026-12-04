@@ -1,0 +1,18 @@
+{
+  "judge_model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "slug": "Mistral-7B-Instruct-v0.3",
+  "gpu": "Tesla T4",
+  "quantization": "4-bit NF4",
+  "transformers": "5.20.2",
+  "torch": "2.11.0+cu130",
+  "pairs": 1814,
+  "judgments_ok": 3628,
+  "judgments_failed": 0,
+  "seconds_per_judgment": 1.557,
+  "gpu_hours_this_judge": 1.57,
+  "mean_prompt_tokens": 1056.3,
+  "max_prompt_tokens": 4763,
+  "mean_abc_probability_mass": 0.994,
+  "peak_gpu_memory_gb": 12.27,
+  "seed": 0
+}
